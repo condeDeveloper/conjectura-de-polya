@@ -1,0 +1,17 @@
+{
+  "name": "conjectura-de-polya",
+  "version": "1.0.0",
+  "description": "A conjectura de Polya varrida ate 10^9 por crivo de Omega: cai em 906.150.257, L chega a +829, e 243 dos 252 zeros de L estao colados no contraexemplo",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test testes/*.test.js",
+    "medir": "node ferramentas/medidor.js"
+  },
+  "license": "MIT",
+  "private": false
+}
